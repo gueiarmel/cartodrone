@@ -1,43 +1,146 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
+  <meta name="description"
+    content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
   <title>Accueil — CartoDrone</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <a href="index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="index.html" aria-current="page">Accueil</a></li>
-        <li><a href="pages/cartographie.html">Cartographie</a></li>
-        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
-        <li><a href="pages/analyses.html">Analyses du sol</a></li>
-        <li><a href="pages/recommandation.html">Recommandation</a></li>
-        <li><a href="pages/a-propos.html">À propos</a></li>
-        <li><a href="pages/contact.html">Contact</a></li>
-      </ul>
-    </nav>
+  <header class="entete">
+    <div class="barreDeNavigation">
+      <a href="index.html">Carto<span>Drone</span></a>
+
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="pages/cartographie.html">Cartographie</a></li>
+          <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+          <li><a href="pages/analyses.html">Analyses du sol</a></li>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/a-propos.html">À propos</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <h1>CartoDrone</h1>
+    <section class="accueil">
+      <div class="accueil1">
+        <h1>Avec CartoDrone, explorez votre sol et cultivez <span>intelligemment</span></h1>
 
-    <!-- TODO :
+        <p> CartoDrone est un site web statique, interactif et pédagogique qui présente la cartographie d'une parcelle (GPS et drone)
+          et les propriétés de son sol (fosse pédologique et analyses physico-chimiques). Illustré par de courtes vidéos,
+          il propose aussi un outil de recommandation : on choisit une culture, et il indique si elle peut réussir et
+          quels apports sont nécessaires.</p>
+
+      </div>
+      <!-- TODO :
       Présentez le projet et son intérêt : à quoi sert ce site, pour qui
       (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
       Donnez un accès direct aux trois catégories (cartographie, fosse,
       analyses du sol) et à l'outil de recommandation.
     -->
+
+      <div class="corp">
+        <h2>Presentation de l'interet du projet</h2>
+        <p> Pédagogique : les futurs élèves apprennent à cartographier un terrain par drone, à réaliser une fosse et à exploiter les informations obtenues.
+          Agronomique : il aide à relier les caractéristiques du sol aux besoins des plantes, pour mieux choisir les cultures.
+          Économique et environnemental : des apports ajustés aux besoins peuvent réduire le gaspillage d'engrais et les  pertes vers l'environnement..
+        </p>
+
+      </div>
+    </section>
+    <section class="interet">
+
+      <div class="titreSection">
+        <h2>Pourquoi utiliser CartoDrone ?</h2>
+
+        <p>
+          Une approche qui associe technologie, pédologie et agriculture.
+        </p>
+      </div>
+
+      <div class="grilleInterets">
+
+        <!-- Premier avantage -->
+        <article class="carteInteret">
+
+          <h3>Intérêt pédagogique</h3>
+
+          <p>
+            Permettre aux futurs élèves d'apprendre à cartographier une parcelle, à réaliser  une fosse pédologique et à comprendre
+            les caractéristiques du sol.
+          </p>
+
+        </article>
+
+        <!-- Deuxième avantage -->
+        <article class="carteInteret">
+
+          <h3>Intérêt agronomique</h3>
+
+          <p>
+            Aider les agriculteurs à mieux connaître leurs sols et à choisir les cultures adaptées à leurs parcelles.
+          </p>
+
+        </article>
+
+        <!-- Troisième avantage -->
+        <article class="carteInteret">
+
+          <h3>Intérêt économique et environnemental</h3>
+
+          <p>
+            Favoriser une utilisation raisonnée  des fertilisants et limiter les pertes et le gaspillage des intrants agricoles.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    </section>
+    <section id="menu" class="menu">
+
+      <h2>Menu</h2>
+
+      <div class="grille">
+        <a class="carte" href="pages/cartographie.html">
+          <img src="images/cartoDrone2.png" alt="cartographie">
+          <p>Cartographie</p>
+        </a>
+        <a class="carte" href="pages/fosse.html">
+          <img src="images/fosse2.jpeg" alt="pedologies">
+          <p>Pédologie</p>
+        </a>
+        <a class="carte" href="pages/analyses.html">
+          <img src="images/analyse-sol.jpg" alt="Analyse du sol">
+          <p>Analyse du sol</p>
+        </a>
+        <a class="carte" href="pages/contact.html">
+          <img src=".png" alt="Recommandation">
+          <p>Recommandation</p>
+        </a>
+
+      </div>
+
+    </section>
+
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom -->Guei Armel</p>
+
   </footer>
 </body>
+
 </html>

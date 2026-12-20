@@ -11,8 +11,9 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
+  <header class="entete">
+     <div class="barreDeNavigation">
+    <a href="../index.html">Carto<span>Drone</span></a>
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
@@ -24,10 +25,93 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
+    </div>
   </header>
 
-  <main>
+  <main class="recommandation">
     <h1>Outil de recommandation de cultures</h1>
+     <section class="intro-recommandation">
+        <h1>Outil de recommandation des cultures</h1>
+
+        <p>
+            Découvrez les cultures adaptées aux caractéristiques de votre sol.
+            Sélectionnez une culture et renseignez la superficie de votre parcelle
+            pour obtenir une recommandation agronomique.
+        </p>
+    </section>
+    <section class="choix-culture">
+
+        <h2>Choisir une culture</h2>
+
+        <form id="formRecommandation">
+
+            <div class="champ">
+                <label for="culture">Culture souhaitée</label>
+
+                <select id="culture" name="culture" required>
+                    <option value="">Sélectionnez une culture</option>
+                    <option value="mais">Maïs</option>
+                    <option value="riz">Riz</option>
+                    <option value="manioc">Manioc</option>
+                    <option value="cacao">Cacao</option>
+                    <option value="poivron">Poivron</option>
+                    <option value="tomate">Tomate</option>
+                </select>
+            </div>
+
+            <div class="champ">
+                <label for="superficie">Superficie de la parcelle (ha)</label>
+
+                <input
+                    type="number"
+                    id="superficie"
+                    name="superficie"
+                    min="0.01"
+                    step="0.01"
+                    placeholder="Exemple : 2"
+                    required
+                >
+            </div>
+
+            <button type="submit">
+                Obtenir une recommandation
+            </button>
+
+        </form>
+
+    </section>
+    <section class="resultats" id="resultats">
+
+        <h2>Résultat de la recommandation</h2>
+
+        <div id="statut">
+            <p>
+                Sélectionnez une culture pour afficher
+                les recommandations adaptées.
+            </p>
+        </div>
+
+        <div id="detailsRecommandation">
+
+            <h3>Apports nutritifs nécessaires</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Éléments nutritifs</th>
+                        <th>Quantité par hectare</th>
+                        <th>Quantité pour la parcelle</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tableauApports">
+                    <!-- Les résultats seront ajoutés par JavaScript -->
+                </tbody>
+            </table>
+
+        </div>
+
+    </section>
 
     <!-- TODO :
       L'utilisateur choisit une culture. La page lui indique :
@@ -39,7 +123,7 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom -->Guei Armel</p>
   </footer>
 </body>
 </html>
